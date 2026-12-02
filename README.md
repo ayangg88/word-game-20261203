@@ -1,8 +1,9 @@
 # LETTERFALL
 
-[Make.fun entry](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg) [Reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/ayangg88/word-game-20261203/reward.svg)
+![make.fun entry](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)
+![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/ayangg88/word-game-20261203/reward.svg)
 
-Referral code: `ye9vf8mj`
+Referral code: ye9vf8mj
 
 A word game about rescuing letters before their fuses burn out. See the game screen for rules and controls.
 

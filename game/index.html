@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LETTERFALL — rescue the fuse</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <header class="masthead"><div class="brand"><span class="brand-mark">L</span><div><p class="eyebrow">A FUSE-RACING WORD GAME</p><h1>LETTERFALL</h1></div></div><div class="round-tag">ROUND <b>01</b></div></header>
+    <section id="screen-start" class="screen start-screen">
+      <div class="hero-copy"><p class="eyebrow">THE LETTERS WON'T WAIT</p><h2>Make a word.<br><em>Beat the burn.</em></h2><p class="intro">Seven columns are filling with letters. Build words from the board before their fuses run out. Each rescued word drops the letters above it into the gaps.</p><button id="start-button" class="button primary">START RESCUE <span>→</span></button></div>
+      <div class="how-card"><div class="how-title"><span class="spark">✳</span><div><p class="eyebrow">HOW TO PLAY</p><h3>Save the letters</h3></div></div><div class="rule-grid"><article><b class="rule-no">01</b><p><strong>Pick 3–8 tiles</strong> in any order. Click tiles, or type their letters. Press Enter or SUBMIT. Backspace removes one; Esc empties the tray.</p></article><article><b class="rule-no">02</b><p><strong>Real words score length² × 10.</strong> Tiles above each rescue fall by gravity. A miss breaks your chain and clears the tray.</p></article><article class="fuse-rule"><b class="rule-no hot">03</b><p><strong>Watch every fuse.</strong> Tiles glow hotter as they age, then crumble for −15. Rescue a tile in its last 3 seconds for <strong>LAST-SECOND ×2.</strong></p></article><article class="gold-rule"><b class="rule-no gold">04</b><p><strong>Gold is wild and worth double.</strong> Click gold, then type its letter. Chain words for ×2, ×3 and beyond. Last 90 seconds; a column at the rim ends the round.</p></article></div><div class="controls"><span>KEYBOARD</span> type letters · <kbd>ENTER</kbd> submit · <kbd>BACKSPACE</kbd> undo · <kbd>ESC</kbd> clear</div></div>
+      <div class="hero-stamp"><span>7</span><small>COLUMNS<br>90 SECONDS</small></div>
+    </section>
+    <section id="screen-play" class="screen play-screen hidden">
+      <div class="hud"><div class="stat"><span>TIME LEFT</span><b id="timer">90</b><i>SEC</i></div><div class="stat score-stat"><span>RESCUE SCORE</span><b id="score">0</b></div><div class="stat chain-stat"><span>CHAIN</span><b id="chain">×1</b></div><div class="stat best-stat"><span>BEST WORD</span><b id="best-word">—</b></div><div class="stat words-stat"><span>WORDS</span><b id="word-count">0</b></div></div>
+      <div class="play-layout"><div class="board-panel"><div class="panel-heading"><div><p class="eyebrow">ACTIVE FIELD</p><h2>Rescue the falling letters</h2></div><div class="fill-label"><span class="pulse"></span> <span id="field-status">FIELD OPEN</span></div></div><div id="board" class="board" aria-label="Seven column letter board"></div><div class="board-foot"><span>↑ FRESH</span><div class="fuse-legend"><span>FUSE HEAT</span><i class="cool"></i><i class="warm"></i><i class="hot"></i><span>CRUMBLE</span></div><span>↓ AGING</span></div><div class="tray-row"><div class="tray-label"><span>WORD TRAY</span><small>3–8 letters</small></div><div id="tray" class="tray" aria-label="Word tray"></div><button id="submit-button" class="button submit">SUBMIT <kbd>↵</kbd></button></div><div id="feedback" class="feedback" role="status">Click tiles or type letters to rescue a word.</div></div>
+      <aside class="side-panel"><div class="side-heading"><p class="eyebrow">RESCUES THIS ROUND</p><span id="rescue-total">00</span></div><div id="word-list" class="word-list"><p class="empty-list">Your rescued words<br>will gather here.</p></div><div class="side-note"><span class="note-icon">✳</span><p>Every second matters.<br><b>Save the oldest tile first.</b></p></div><button id="quit-button" class="quiet-button">END ROUND</button></aside></div>
+    </section>
+    <section id="screen-end" class="screen end-screen hidden"><div class="end-orbit">✳</div><p class="eyebrow">RESCUE WINDOW CLOSED</p><h2>Round <em>complete.</em></h2><p id="end-reason" class="end-reason">The last letters have settled.</p><div class="final-score"><span>FINAL SCORE</span><strong id="final-score">0</strong><small>POINTS</small></div><div class="end-stats"><div><span>BEST WORD</span><b id="final-best">—</b></div><div><span>WORDS FOUND</span><b id="final-words">0</b></div><div><span>BEST CHAIN</span><b id="final-chain">×1</b></div></div><div id="final-word-list" class="final-word-list"></div><button id="again-button" class="button primary">PLAY AGAIN <span>↻</span></button></section>
+    <footer><span>LETTERFALL <i>•</i> KEEP YOUR EYES ON THE FUSE</span><span>NO WORD LEFT BEHIND</span></footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
